@@ -1,7 +1,7 @@
 # 1-300 ``Azeroth``
 
 ## 1-65
-### ``Durotar``
+### `Durotar`
 <details><summary>Image of route</summary>
 
 ![image](https://user-images.githubusercontent.com/5220547/195933430-539e7d33-b969-48a2-850b-665bf51f3a0f.png)
@@ -11,17 +11,17 @@
 ```
 WOTLKC:Routes:Copper:Durotar:XjFeVF5TUm91dGVEYXRhXlReU3Zpc2libGVeQl5Tcm91dGVeVF5OMV5ONTEwOTE3MjJeTjJeTjU0NjcxOTIyXk4zXk41NjM2MjUzNV5ONF5ONTU4NjI3NzleTjVeTjU0NTcyNzUzXk42Xk41NTEyMzAyMF5ON15ONTgwNDI5OTdeTjheTjU1NjczMjgyXk45Xk41NjA4MzY2NV5OMTBeTjU1Nzg0MDQzXk4xMV5ONTcyODQyMDFeTjEyXk41OTMzNDE1Nl5OMTNeTjU2ODg0NTM4Xk4xNF5ONTUzOTQ4MTFeTjE1Xk40OTk2NDk5Ml5OMTZeTjQ2NzE0OTE4Xk4xN15ONDQ1MDQ5MTleTjE4Xk40MzEzNDM5OV5OMTleTjQxMDA1MTQ5Xk4yMF5OMzY3NzUzMzdeTjIxXk4zNjA2NDMwNF5OMjJeTjM2NzgzNDY5Xk4yM15ONDA5MDM1MjFeTjI0Xk40MzM2Mzc3NV5OMjVeTjQ0NzQzNTQ3Xk4yNl5ONDY5NDM1MDVeTjI3Xk40NTY1MzI1OF5OMjheTjQ1NjIyNzIzXk4yOV5ONDY1NTIzNDdeTjMwXk40ODIwMjE1OV5OMzFeTjQ5NzAyMTQzXk4zMl5ONDk1NzE4NTRedF5TbG9vcGVkXk4xXlNoaWRkZW5eYl5Tc2VsZWN0aW9uXlRedF5TdGFib29zXlRedF5TbGVuZ3RoXkY1MTA1ODY0NTgwNzAxMTExXmYtMzleU3RhYm9vbGlzdF5UXnReU2RiX3R5cGVeVF50XnReU1JvdXRlTmFtZV5TQ29wcGVyXlNSb3V0ZVpvbmVeTjE0MTFeU1JvdXRlS2V5XlNDb3BwZXJedF5e
 ```
-### ``Mulgore``
-### ``Tirisfal Glades``
-### ``Elwynn Forest``
-### ``Darkshore``
-### ``Dun Morogh``
+### `Mulgore`
+### `Tirisfal Glades`
+### `Elwynn Forest`
+### `Darkshore`
+### `Dun Morogh`
 
 ## 65-125
-### ``Hillsbrad Foothills``
-### ``Redridge Mountains``
-### ``Ashenvale``
-### ``The Barrens``
+### `Hillsbrad Foothills`
+### `Redridge Mountains`
+### `Ashenvale`
+### `The Barrens`
 <details><summary>Image of route</summary>
 
 ![image](https://user-images.githubusercontent.com/115741510/195933514-d9140798-b1a2-4da4-90d1-55f2a726b604.png)
@@ -38,14 +38,26 @@ WOTLKC:Routes:Mining 65-125 2:The Barrens:XjFeVF5TUm91dGVEYXRhXlReU3Zpc2libGVeQl
 ```
 
 ## 125-175
+### `Arathi Highlands`
+### `Desolace`
+### `Thousand Needles`
 
 ## 175-245
+### `The Hinterlands`
+### `Tanaris`
 
 ## 245-275
+### `Un'Goro Crater`
+### `Blasted Lands`
+### `Felwood`
 
 ## 275-300
 
 # 300-350 ``Outland``
+### `Un'goro Crater`
+### `Eastern Plaguelands`
+### `Winterspring`
+### `Burning Steppes`
 
 ## 300-325 
 
