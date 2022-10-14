@@ -7,6 +7,10 @@
 ## 1-65 ``Darkshore``
 ## 1-65 ``Dun Morogh``
 
+## 1-65
+### Durotar
+### Mulgore
+
 ## 65-125 ``Hillsbrad Foothills``, ``Redridge Mountains``, ``Ashenvale``, ``The Barrens``
 
 ## 125-175
