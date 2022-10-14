@@ -8,7 +8,11 @@
 ### ``Darkshore``
 ### ``Dun Morogh``
 
-## 65-125 ``Hillsbrad Foothills``, ``Redridge Mountains``, ``Ashenvale``, ``The Barrens``
+## 65-125
+### ``Hillsbrad Foothills``
+### ``Redridge Mountains``
+### ``Ashenvale``
+### ``The Barrens``
 
 ## 125-175
 
